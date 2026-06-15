@@ -1,12 +1,12 @@
-# 2M Production
+# HospLink
 
 <p align="center">
-  <img src="App Screens/home.jpeg" width="900"/>
+  <img src="App Screens/HomeP.jpeg" width="850"/>
 </p>
 
 ## 📱 About The App
 
-**2M Production** is an offline-first inventory and sales management application tailored for plastic manufacturing facilities. The app streamlines the process of tracking live factory production, such as injection molding counts, and synchronizes this data seamlessly with sales records, customer debt, and stock levels through a unified dashboard.
+**HospLink** is a Flutter-based healthcare platform that connects patients with hospitals through a unified digital experience. The application allows patients to discover hospitals, submit medical requests, track request status, communicate with hospitals, and manage their medical history, while hospitals can review and manage incoming patient requests efficiently.
 
 ---
 
@@ -18,91 +18,165 @@
 
 ## 📊 Project Statistics
 
-- **Total Screens:** 10+ Functional Screens
-- **Main Features:** Inventory, Sales POS, Production Tracking, Analytics
-- **Firebase Services:** Authentication, Cloud Firestore
-- **Languages:** Dart (Flutter)
-- **Architecture:** Clean Architecture (Feature-Based)
-- **State Management:** Flutter Bloc
+* 20+ Screens
+* Dual User Roles (Patient & Hospital)
+* Firebase Backend
+* Clean Architecture
+* Flutter Bloc State Management
+* Arabic & English Ready
+* Dark & Light Themes
+* Real-Time Healthcare Requests
+* Hospital Management Dashboard
+* Patient Request Tracking System
 
 ---
 
-## ✨ Features
+## ✨ Key Features
 
-### 🔐 Authentication & Onboarding
+### 👤 Patient Features
 
-- **Secure Login:** Firebase-powered authentication system.
-- **Intro/Splash:** Smooth onboarding experience.
+✔ Browse Hospitals
 
-### 🏠 Dashboard & Analytics
+✔ Search Hospitals
 
-- **Live Inventory Dashboard:** Real-time data streams utilizing Firestore `query.snapshots()`.
-- **Profit Tracking:** Comprehensive analytics for monitoring business profitability.
-- **Order History:** Detailed logs of past transactions and orders.
+✔ Hospital Details
 
-### 🛒 Inventory & Production
+✔ Send Medical Requests
 
-- **Production Tracking:** Dedicated module for injection sessions and factory outputs.
-- **Stock Management:** Seamlessly add and manage product inventory.
-- **Product Details:** In-depth view of individual product metrics.
+✔ Track Request Status
 
-### 💼 Sales & POS
+✔ Favorite Hospitals
 
-- **Record Sales:** Fast and reliable Point of Sale system.
-- **Customer Lifetime Value:** Track ongoing customer debt and transaction history.
-- **Atomic Transactions:** Ensures robust data integrity using `firestore.runTransaction` for simultaneous stock and history updates.
+✔ Notification Center
 
-### ⚙️ Settings & Localization
+✔ Patient Profile Management
 
-- **Bilingual Support:** Full Arabic and English localization via `easy_localization`.
-- **Dynamic Theming:** Built-in Dark and Light themes.
-- **Offline Resilience:** Graceful network degradation using `Shared Preferences` for offline caching.
+✔ Medical History
+
+✔ Chat Interface
+
+---
+
+### 🏥 Hospital Features
+
+✔ View Incoming Requests
+
+✔ Accept Patient Requests
+
+✔ Manage Accepted Cases
+
+✔ View Patient Details
+
+✔ Notification Management
+
+✔ Hospital Profile Management
+
+✔ Patient History Tracking
+
+---
+
+### 🔐 Authentication
+
+✔ Login & Registration
+
+✔ Multi-Step Account Setup
+
+✔ Forgot Password
+
+✔ Role-Based Registration (Patient / Hospital)
+
+---
+
+### ⚙️ Additional Features
+
+✔ Dark & Light Themes
+
+✔ Responsive UI
+
+✔ Firebase Integration
+
+✔ State Management Using Bloc
+
+✔ Profile Editing
 
 ---
 
 ## 📸 App Screens
 
-### Authentication & Dashboard
+### Welcome & Authentication
 
 <p align="center">
-  <img src="App Screens/splash.jpeg" width="200"/>
-  <img src="App Screens/Login.jpeg" width="200"/>
-  <img src="App Screens/home.jpeg" width="200"/>
+  <img src="App Screens/welcom.jpeg" width="200"/>
+  <img src="App Screens/LoginP.jpeg" width="200"/>
+  <img src="App Screens/loginH.jpeg" width="200"/>
 </p>
 
-### Inventory & Details
+### Patient Registration
 
 <p align="center">
-  <img src="App Screens/productdetails.jpeg" width="200"/>
-  <img src="App Screens/addProduct.jpeg" width="200"/>
-  <img src="App Screens/injuction.jpeg" width="200"/>
+  <img src="App Screens/registerP1.jpeg" width="200"/>
+  <img src="App Screens/registerP2.jpeg" width="200"/>
+  <img src="App Screens/registerP3.jpeg" width="200"/>
 </p>
 
-### Sales & Analytics
+### Hospital Registration
 
 <p align="center">
-  <img src="App Screens/recordSale.jpeg" width="200"/>
-  <img src="App Screens/profits.jpeg" width="200"/>
+  <img src="App Screens/registerH1.jpeg" width="200"/>
+  <img src="App Screens/registerH2.jpeg" width="200"/>
+  <img src="App Screens/registerH3.jpeg" width="200"/>
 </p>
 
-### Settings & Theming
+### Patient Dashboard
 
 <p align="center">
-  <img src="App Screens/arabic.jpeg" width="200"/>
+  <img src="App Screens/HomeP.jpeg" width="200"/>
+  <img src="App Screens/homeP2.jpeg" width="200"/>
+  <img src="App Screens/FavoritP.jpeg" width="200"/>
+  <img src="App Screens/hospitaldetailsP.jpeg" width="200"/>
+</p>
+
+### Patient Requests
+
+<p align="center">
+  <img src="App Screens/requestsP.jpeg" width="200"/>
+  <img src="App Screens/sentRequest.jpeg" width="200"/>
+</p>
+
+### Hospital Dashboard
+
+<p align="center">
+  <img src="App Screens/P.jpeg" width="200"/>
+  <img src="App Screens/acceptedcasesH.jpeg" width="200"/>
+  <img src="App Screens/acseptedH.jpeg" width="200"/>
+  <img src="App Screens/messageH.jpeg" width="200"/>
+</p>
+
+### Patient Details
+
+<p align="center">
+  <img src="App Screens/detailspatientH.jpeg" width="200"/>
+</p>
+
+### Settings & Profile
+
+<p align="center">
+  <img src="App Screens/SettingP.jpeg" width="200"/>
+  <img src="App Screens/EditProfileH.jpeg" width="200"/>
+</p>
+
+### Dark Mode
+
+<p align="center">
   <img src="App Screens/dark0.jpeg" width="200"/>
+  <img src="App Screens/dark1.jpeg" width="200"/>
 </p>
 
 ---
 
 ## 🏗️ Architecture
 
-This project implements **Clean Architecture** with a **Feature-Based** directory structure.
-
-- **Presentation Layer:** UI and State Management (`flutter_bloc`).
-- **Domain Layer:** Business logic, entities, and use cases.
-- **Data Layer:** Remote/Local data sources and repositories.
-
-This modularity ensures high testability and complete separation of UI components from complex Firebase and caching logic.
+The project follows **Clean Architecture** with a **Feature-Based Structure**, separating Presentation, Domain, and Data layers to ensure scalability, maintainability, and testability.
 
 ---
 
@@ -110,35 +184,42 @@ This modularity ensures high testability and complete separation of UI component
 
 ### Core Technologies
 
-- **Framework:** Flutter
-- **Language:** Dart
-- **Backend:** Firebase (Auth, Cloud Firestore)
+* Flutter
+* Dart
+* Firebase Authentication
+* Cloud Firestore
 
-### State Management & Architecture
+### Architecture & State Management
 
-- **State Management:** Flutter Bloc
-- **Dependency Injection:** GetIt
-- **Navigation:** GoRouter
+* Flutter Bloc
+* GetIt
+* GoRouter
 
-### Utilities & Tools
+### Additional Tools
 
-- **Functional Programming:** Dartz (`Either<Failure, Type>` for predictable error handling)
-- **Local Storage/Cache:** Shared Preferences
-- **Localization:** Easy Localization
-- **Responsive UI:** Flutter ScreenUtil
-- **Animations:** Lottie
+* Shared Preferences
+* Easy Localization
+* Flutter ScreenUtil
+* Lottie Animations
+* Flutter SVG
 
 ---
 
 ## 🔥 Technical Highlights
 
-- **Atomic Firestore Transactions:** Uses `firestore.runTransaction` to simultaneously deduct stock and update customer history securely.
-- **Offline Cache Fallback:** Traps network timeouts and degrades gracefully to `Shared Preferences` or Firebase cache, keeping the UI fully responsive.
-- **Functional Error Handling:** The entire data pipeline leverages `dartz` to guarantee a predictable and crash-free error state management system.
-- **Real-time Firestore Streams:** Live synchronization of inventory and data across the app.
+* Real-time hospital and patient data synchronization using Cloud Firestore.
+* Feature-based Clean Architecture with clear separation of concerns.
+* State management powered by Flutter Bloc.
+* Role-based user experience for Patients and Hospitals.
+* Responsive UI optimized for different screen sizes.
+* Firebase-powered authentication and data management.
 
 ---
 
 ## 👨‍💻 Author
 
 Developed by **Eslam Emad**
+
+<p align="center">
+  <b>Flutter Developer</b>
+</p>
