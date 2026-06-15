@@ -1,9 +1,5 @@
 # HospLink
 
-<p align="center">
-  <img src="App Screens/HomeP.jpeg" width="850"/>
-</p>
-
 ## 📱 About The App
 
 **HospLink** is a Flutter-based healthcare platform that connects patients with hospitals through a unified digital experience. The application allows patients to discover hospitals, submit medical requests, track request status, communicate with hospitals, and manage their medical history, while hospitals can review and manage incoming patient requests efficiently.
